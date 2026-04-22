@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OBS AI Narrator Receiver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="receiver-body">
+    <main class="receiver-shell">
+      <section class="receiver-card">
+        <p class="eyebrow">OBS Browser Source</p>
+        <h1>Audio Receiver</h1>
+        <p class="subtitle">
+          Use this page as the Browser Source in OBS. It listens for commentary events and plays the audio from here.
+        </p>
+        <div class="receiver-meta">
+          <span id="receiver-connection" class="status-pill pending">Connecting...</span>
+          <span id="receiver-provider" class="tag muted">Waiting for events</span>
+        </div>
+        <p id="receiver-last-line" class="receiver-last-line">No commentary received yet.</p>
+      </section>
+    </main>
+
+    <audio id="receiver-audio" preload="auto"></audio>
+    <script src="/receiver.js" type="module"></script>
+  </body>
+</html>

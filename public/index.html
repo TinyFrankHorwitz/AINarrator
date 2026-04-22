@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OBS AI Narrator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Live Match Control</p>
+          <h1>OBS AI Narrator</h1>
+          <p class="subtitle">
+            Eventos de fútbol narrados por IA para transmisiones en vivo.
+            <!--Trigger football events, generate live commentary, and push audio to the dedicated OBS receiver source.-->
+          </p>
+        </div>
+        <div class="status-card">
+          <p class="status-label">System Status</p>
+          <div id="status-pill" class="status-pill">Checking...</div>
+          <p id="provider-summary" class="status-copy">Loading provider info...</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow"><!--Event Triggers-->Disparadores de Eventos</p>
+            <h2><!--Commentary Buttons-->Botones de Narración</h2>
+          </div>
+          <label class="context-field">
+            <span><!--Optional live context-->Contexto customizado</span>
+            <input
+              id="context-input"
+              type="text"
+              maxlength="140"
+              placeholder="Ejemplo: Los rojos van ganando 2-1 con 10 minutos restantes..."
+            />
+          </label>
+        </div>
+
+        <div id="event-grid" class="event-grid"></div>
+      </section>
+
+      <section class="output-grid">
+        <article class="card commentary-card">
+          <p class="eyebrow">Latest Line</p>
+          <h2><!--Generated Commentary-->Narraciones Generadas</h2>
+          <p id="commentary-output" class="commentary-output">
+            Presiona un botón de evento para generar tu primera narración en vivo.
+            <!--Press an event button to generate your first live narration.-->
+          </p>
+          <div class="meta-row">
+            <span id="event-tag" class="tag">No event yet</span>
+            <span id="provider-tag" class="tag muted">Waiting</span>
+          </div>
+        </article>
+
+        <article class="card history-card">
+          <p class="eyebrow">Match Feed</p>
+          <h2><!--Recent Events-->Eventos Recientes</h2>
+          <ul id="history-list" class="history-list">
+            <li class="history-empty">
+              No hay narraciones generadas aún.
+              <!--No commentary generated yet.--></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
