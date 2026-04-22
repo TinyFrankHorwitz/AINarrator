@@ -1,13 +1,13 @@
-# OBS AI Narrator MVP
+# AI Narrator MVP
 
-A simple MVP for live amateur football broadcasts that turns button presses into AI-generated commentary and streams playback to a dedicated OBS browser-source receiver.
+A simple MVP for live amateur football broadcasts that turns button presses into AI-generated commentary and streams playback to a dedicated browser-source receiver.
 
 ## What it does
 
 - Shows a sports-style control panel with match event buttons
 - Generates 1-2 sentence commentator lines for each event
 - Converts commentary to audio with ElevenLabs, browser speech, or Puter
-- Streams commentary events to a separate receiver page for OBS audio playback
+- Streams commentary events to a separate receiver page audio playback
 
 ## Stack
 
@@ -15,7 +15,6 @@ A simple MVP for live amateur football broadcasts that turns button presses into
 - Backend: Node.js + Express
 - Commentary: Gemini, OpenAI, or mock mode
 - Speech: ElevenLabs, browser speech synthesis, or Puter server-side TTS
-- OBS integration: dedicated Browser Source receiver page fed by server-sent events
 
 ## Quick start
 
